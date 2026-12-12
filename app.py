@@ -35,7 +35,7 @@ def load_artifacts():
   scaler = pickle.load(open("scaler.pkl", "rb"))
   encoder = pickle.load(open("label_encoder.pkl", "rb"))
   features = pickle.load(open("features.pkl", "rb"))
-    return model, scaler, encoder, features
+  return model, scaler, encoder, features
 
 
 try:
