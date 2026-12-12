@@ -31,10 +31,10 @@ st.set_page_config(
 # ----------------------------------------------------------------------------
 @st.cache_resource
 def load_artifacts():
-model = pickle.load(open("model.pkl", "rb"))
-scaler = pickle.load(open("scaler.pkl", "rb"))
-encoder = pickle.load(open("label_encoder.pkl", "rb"))
-features = pickle.load(open("features.pkl", "rb"))
+  model = pickle.load(open("model.pkl", "rb"))
+  scaler = pickle.load(open("scaler.pkl", "rb"))
+  encoder = pickle.load(open("label_encoder.pkl", "rb"))
+  features = pickle.load(open("features.pkl", "rb"))
     return model, scaler, encoder, features
 
 
