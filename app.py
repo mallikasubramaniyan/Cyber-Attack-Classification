@@ -10,7 +10,7 @@ Optional (for the demo):
 """
 import os
 
-import joblib
+import pickle
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
