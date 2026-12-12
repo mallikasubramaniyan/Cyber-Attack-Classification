@@ -10,7 +10,7 @@ Optional (for the demo):
 """
 import os
 
-import pickle
+import joblib
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -31,10 +31,10 @@ st.set_page_config(
 # ----------------------------------------------------------------------------
 @st.cache_resource
 def load_artifacts():
-  model = pickle.load(open("model.pkl", "rb"))
-  scaler = pickle.load(open("scaler.pkl", "rb"))
-  encoder = pickle.load(open("label_encoder.pkl", "rb"))
-  features = pickle.load(open("features.pkl", "rb"))
+  model = joblib.load("model.pkl")
+  scaler = joblib.load("scaler.pkl")
+  encoder = joblib.load("label_encoder.pkl")
+  features = joblib.load("features.pkl")
   return model, scaler, encoder, features
 
 
