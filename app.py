@@ -31,10 +31,10 @@ st.set_page_config(
 # ----------------------------------------------------------------------------
 @st.cache_resource
 def load_artifacts():
-    model = joblib.load("model.pkl")           # trained Random Forest
-    scaler = joblib.load("scaler.pkl")         # RobustScaler fitted on training data
-    encoder = joblib.load("label_encoder.pkl")  # 0..6 -> attack names
-    features = joblib.load("features.pkl")     # the 34 feature names in training order
+    model = pickle.load(open("model.pkl","rb"))           # trained Random Forest
+    scaler = pickle.load(open("scaler.pkl",rb"))         # RobustScaler fitted on training data
+    encoder = pickle.load(open("label_encoder.pkl","rb"))  # 0..6 -> attack names
+    features = pickle.load(open("features.pkl","rb")     # the 34 feature names in training order
     return model, scaler, encoder, features
 
 
